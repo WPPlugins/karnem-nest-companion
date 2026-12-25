@@ -1,0 +1,174 @@
+# Italian translation of Karnem Nest Companion.
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Karnem Nest Companion 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/karnem-nest-companion\n"
+"PO-Revision-Date: 2026-12-13 09:40+0100\n"
+"Last-Translator: Sean Durnin\n"
+"Language-Team: Italiano\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: karnem-nest-companion\n"
+
+msgid "Earth 2026"
+msgstr "Earth 2026"
+
+msgid "One Stage. A thousand shows."
+msgstr "Un palco. Mille spettacoli."
+
+msgid "Your own venue: a programme, show cards and a box office."
+msgstr "Il tuo teatro: un programma, le schede degli spettacoli e una biglietteria."
+
+msgid "The Long Night"
+msgstr "The Long Night"
+
+msgid "One Circus. A thousand worlds."
+msgstr "Un Circo. Mille mondi."
+
+msgid "A travelling circus of wonders, where the night lasts longest."
+msgstr "Un circo itinerante di meraviglie, dove la notte dura di più."
+
+msgid "Sorry, you are not allowed to change the world."
+msgstr "Non hai i permessi per cambiare mondo."
+
+#, php-format
+msgid "Previewing: %s"
+msgstr "Anteprima: %s"
+
+#, php-format
+msgid "World: %s"
+msgstr "Mondo: %s"
+
+#, php-format
+msgid "Move to %s"
+msgstr "Passa a %s"
+
+msgid "Exit preview"
+msgstr "Esci dall’anteprima"
+
+#, php-format
+msgid "Preview %s"
+msgstr "Anteprima di %s"
+
+#, php-format
+msgid "↶ Undo (back to %s)"
+msgstr "↶ Annulla (torna a %s)"
+
+#, php-format
+msgid "Your site now lives in %s."
+msgstr "Ora il tuo sito vive in %s."
+
+msgid "View the site →"
+msgstr "Vedi il sito →"
+
+msgid "↶ Undo"
+msgstr "↶ Annulla"
+
+#, php-format
+msgid "Undone: your site is back in %s, with your own style changes."
+msgstr "Annullato: il tuo sito è di nuovo in %s, con le tue modifiche di stile."
+
+msgid "The world could not be changed. Please try again."
+msgstr "Non è stato possibile cambiare mondo. Riprova."
+
+msgid "Karnem Nest · Worlds"
+msgstr "Karnem Nest · Mondi"
+
+msgid "Activate the Karnem Nest theme to choose its world here."
+msgstr "Attiva il tema Karnem Nest per sceglierne qui il mondo."
+
+msgid "One theme. Two worlds. One soul. Pick the world your site lives in: the stage, the cover and the box office change together."
+msgstr "Un tema. Due mondi. Un’anima sola. Scegli il mondo in cui vive il tuo sito: la sala, la copertina e la biglietteria cambiano insieme."
+
+msgid "Active world"
+msgstr "Mondo attivo"
+
+msgid "Active"
+msgstr "Attivo"
+
+msgid "Preview ↗"
+msgstr "Anteprima ↗"
+
+msgid "(opens in a new tab)"
+msgstr "(si apre in una nuova scheda)"
+
+msgid "Moving to another world replaces any custom changes made in Appearance → Editor → Styles. Changed your mind? \"Undo\" brings them back for one hour."
+msgstr "Passare a un altro mondo sostituisce le modifiche fatte in Aspetto → Editor → Stili. Hai cambiato idea? «Annulla» le riporta per un’ora."
+
+msgid "Winter"
+msgstr "Inverno"
+
+msgid "Spring"
+msgstr "Primavera"
+
+msgid "Summer"
+msgstr "Estate"
+
+msgid "Autumn"
+msgstr "Autunno"
+
+msgid "The Warmth Within"
+msgstr "Il calore dentro"
+
+msgid "The Wisteria Awakens"
+msgstr "Il risveglio del glicine"
+
+msgid "The Golden Reflections"
+msgstr "I riflessi d’oro"
+
+msgid "The Long Evening"
+msgstr "La lunga sera"
+
+msgid "Seasons of the theatre"
+msgstr "Stagioni del teatro"
+
+msgid "Dress the cover in the season of the year"
+msgstr "Vesti la copertina con la stagione dell’anno"
+
+msgid "In both worlds the cover changes by itself at every equinox and solstice. In The Long Night the seasons have their own names: The Wisteria Awakens, The Golden Reflections, The Long Evening, The Warmth Within. On Earth 2026 they are simply spring, summer, autumn and winter. Off by default: the cover stays the one of the theme, winter in The Long Night and autumn on Earth 2026."
+msgstr "In tutti e due i mondi la copertina cambia da sola a ogni equinozio e solstizio. In The Long Night le stagioni hanno nomi propri: Il risveglio del glicine, I riflessi d’oro, La lunga sera, Il calore dentro. Su Earth 2026 sono semplicemente primavera, estate, autunno e inverno. Spenta di serie: la copertina resta quella del tema, l’inverno in The Long Night e l’autunno su Earth 2026."
+
+msgid "Hemisphere of your theatre:"
+msgstr "Emisfero del tuo teatro:"
+
+msgid "Boreal (northern) hemisphere"
+msgstr "Emisfero boreale"
+
+msgid "Austral (southern) hemisphere"
+msgstr "Emisfero australe"
+
+#, php-format
+msgid "Today: %1$s, %2$s."
+msgstr "Oggi: %1$s, %2$s."
+
+#, php-format
+msgid "Today: %s."
+msgstr "Oggi: %s."
+
+msgid "opens a larger picture"
+msgstr "apre un’immagine più grande"
+
+msgid "Click a card to see the cover larger. To see your whole site in the other world, use World in the toolbar."
+msgstr "Fai clic su un cartoncino per vedere la copertina più grande. Per vedere tutto il sito nell’altro mondo, usa Mondo nella barra in alto."
+
+msgid "Season cover"
+msgstr "Copertina della stagione"
+
+msgid "Close"
+msgstr "Chiudi"
+
+msgid "Available when Karnem Nest is the active theme."
+msgstr "Disponibile quando Karnem Nest è il tema attivo."
+
+msgid "Seasons"
+msgstr "Stagioni"
+
+msgid "Worlds"
+msgstr "Mondi"
+
+msgid "Choose, preview and undo the two worlds of Karnem Nest (The Long Night and Earth 2026) with one click, from the Dashboard or the toolbar. Plus, if you wish, the four seasons of Karnem Nest on the cover of both worlds. No scripts on the front end, no tracking."
+msgstr "Scegli, guarda in anteprima e annulla i due mondi di Karnem Nest (The Long Night ed Earth 2026) con un clic, dalla Bacheca o dalla barra in alto. In più, se vuoi, le quattro stagioni di Karnem Nest sulla copertina di tutti e due i mondi. Nessuno script sul sito, nessun tracciamento."
